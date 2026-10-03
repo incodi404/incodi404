@@ -1,8 +1,8 @@
 # Hi 👋, I'm Dipankar Chowdhury
 
-### Backend engineer (Golang & Node JS) · Security & systems · eBPF, gRPC, distributed SIEM
+### Full Stack Developer (Backend & DevOps focused) (Golang & Node JS) · Security & systems · eBPF, gRPC, distributed systems
 
-- 🔭 I'm currently working on **A Golang-based distributed SIEM with integrated incident response, built from scratch — Linux agent with eBPF telemetry, real-time alerting, a central server, and C2-based remediation.**
+- 🔭 I'm currently working on **a multi-tenant SaaS and a context engine**
 
 - 🌱 I'm currently learning **System Design, API Security, eBPF and Kubernetes**
 
@@ -17,9 +17,9 @@
 
 - ⚡ Fun fact **I built almost 10+ IoT and Embedded projects with Arduino, NodeMCU, Bolt IoT. I published a research paper on one of my projects. All that happened when I was in college.**
 
-- 📝 I regularly write articles on **[https://buildwithease.hashnode.dev/](https://buildwithease.hashnode.dev/)**
+- 📝 I write articles on **[https://buildwithease.hashnode.dev/](https://buildwithease.hashnode.dev/)**
 
-- 📄 Know about my experiences **[My Resume](https://drive.google.com/file/d/1PZFxUV3uedQYl6Wbiypq-SbVEInl3Soj/view?usp=sharing)**
+- 📄 Know about my experiences **[My Resume](https://incodi404.github.io/dipankar_chowdhury_full_stack_developer.pdf)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
