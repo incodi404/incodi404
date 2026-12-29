@@ -2,8 +2,6 @@
 
 ### Full Stack Developer (Backend & DevOps focused) (Golang & Node JS) · Security & systems · eBPF, gRPC, distributed systems
 
-- 🔭 I'm currently working on **a multi-tenant SaaS and a context engine**
-
 - 🌱 I'm currently learning **System Design, API Security, eBPF and Kubernetes**
 
 - 👯 I'm looking to collaborate on
@@ -11,7 +9,7 @@
   2. grafana/loki
   3. Linux**
 
-- 💬 Ask me about **Golang, Node JS, React JS, React Native, gRPC, WebRTC, Websocket, PostgreSQL, MongoDB, Redis, Docker and Elasticsearch**
+- 💬 Ask me about **Golang, Node JS, React JS, gRPC, WebRTC, Websocket, PostgreSQL, MongoDB, Redis, Docker and Elasticsearch**
 
 - 📫 How to reach me **chowdhurydipankar1106@gmail.com**
 
