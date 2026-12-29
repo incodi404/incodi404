@@ -1,105 +1,100 @@
 # Dipankar Chowdhury
 
-\<p align="center">
-&#x20; \<samp>BACKEND ENGINEERING · DISTRIBUTED SYSTEMS · INFRASTRUCTURE\</samp>
-\</p>
+### Platform Engineering · Backend Systems · Cloud Infrastructure
 
-\<p align="center">   Building backend systems, developer tools, and infrastructure software.   \<br/>   Interested in the engineering behind scalable, reliable, and observable systems. \</p>
+I build backend systems and developer infrastructure, with an interest in distributed systems, cloud-native architectures, and AI infrastructure.
 
-\<p align="center">   \<a href="[https://github.com/incodi404](https://github.com/incodi404)">     \<img src="[https://img.shields.io/badge/GitHub-incodi404-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-incodi404-181717?style=flat-square\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/dipankar-chowdhury/](https://www.linkedin.com/in/dipankar-chowdhury/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin)" />   \</a>   \<a href="[https://x.com/JS_Guy302](https://x.com/JS_Guy302)">     \<img src="[https://img.shields.io/badge/X-Follow-000000?style=flat-square&logo=x](https://img.shields.io/badge/X-Follow-000000?style=flat-square\&logo=x)" />   \</a>   \<a href="[https://buildwithease.hashnode.dev/](https://buildwithease.hashnode.dev/)">     \<img src="[https://img.shields.io/badge/Hashnode-Articles-2962FF?style=flat-square&logo=hashnode](https://img.shields.io/badge/Hashnode-Articles-2962FF?style=flat-square\&logo=hashnode)" />   \</a> \</p>
+Currently exploring **Go, Kubernetes, Terraform, and LLM serving systems.**
+
+[GitHub](https://github.com/incodi404) · [LinkedIn](YOUR_LINKEDIN_URL) · [X](https://x.com/JS_Guy302) · [Writing](https://buildwithease.hashnode.dev/)
 
 ---
 
-## `01` / About
+## Selected Work
 
-I'm Dipankar, a software engineer focused on backend engineering and systems development.
+A selection of systems and tools I'm building.
 
-I enjoy working close to the infrastructure layer, understanding how systems communicate, process data, handle failures, and scale under workloads.
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-My primary interests include:
+### [Docku ↗](https://github.com/incodi404/docku)
 
-- Backend architecture and distributed systems
-- Go, Node.js, and TypeScript
-- Containerization and cloud infrastructure
-- Linux internals, eBPF, and observability
-- AI agents and LLM infrastructure
+**Autonomous Docker Agent**
 
-I prefer building systems, understanding their internals, and learning through engineering rather than just assembling frameworks.
+An AI agent that analyzes application structures, generates Docker configurations, executes them, and iteratively corrects failures using runtime feedback.
 
-## `02` / Selected Projects
+`TypeScript` `LangGraph` `Docker`
 
-### [Docku](https://github.com/incodi404/docku)
+\</td>
+\<td width="50%" valign="top">
 
-**Autonomous AI Agent for Docker**
+### [Logintel ↗](https://github.com/incodi404/logintel)
 
-An AI agent that analyzes application structures, generates Docker configurations, executes Docker workflows, and iteratively corrects configuration failures using runtime feedback.
+**Linux Endpoint Monitoring**
 
-`TypeScript` `LangGraph` `Docker` `LLMs`
+Exploring kernel-level event collection, eBPF, Linux monitoring, and security observability.
 
-### [Logintel](https://github.com/incodi404/logintel)
+`Go` `eBPF` `Linux`
 
-**Linux Endpoint Monitoring & Security Agent**
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-An open-source Linux endpoint agent exploring kernel-level event monitoring, eBPF, file activity monitoring, and centralized security visibility.
+### [Hookr ↗](https://github.com/incodi404/hookr)
 
-`Go` `eBPF` `Linux` `gRPC`
+**Webhook Delivery Infrastructure**
 
-### [Logintel Server](https://github.com/incodi404/logintel-server)
+Building a self-hosted webhook delivery system with asynchronous processing and distributed messaging.
 
-**Centralized Log Processing & SIEM Backend**
+`Go` `NATS` `PostgreSQL` `Redis`
 
-A Go-based backend for log ingestion, processing, storage, and security event management using distributed infrastructure components.
+\</td>
+\<td width="50%" valign="top">
 
-`Go` `gRPC` `Elasticsearch` `NATS JetStream` `Kibana`
-
-### [GoWrite](https://github.com/incodi404/gowrite)
+### [GoWrite ↗](https://github.com/incodi404/gowrite)
 
 **HTTP Proxy Server**
 
-A Go-based HTTP proxy server built to explore networking, request handling, and proxy internals.
+A Go project exploring HTTP request handling, networking, and proxy internals.
 
 `Go` `HTTP` `Networking`
 
----
-
-## `03` / Technology Stack
-
-**Languages**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=go,ts,js,python](https://skillicons.dev/icons?i=go,ts,js,python)" />
-\</p>
-
-**Backend & Data**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,redis](https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,redis)" />
-\</p>
-
-**Infrastructure & Systems**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,terraform,jenkins](https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,terraform,jenkins)" />
-\</p>
-
-**Tools & Technologies**
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,bash,nginx,grafana](https://skillicons.dev/icons?i=git,github,bash,nginx,grafana)" /> \</p>
-
-## `04` / Current Engineering Interests
-
-- Kubernetes and infrastructure automation
-- Platform engineering and cloud-native systems
-- AI inference infrastructure and LLM serving
-- Distributed systems and backend performance
-- Linux observability and eBPF
-
-## `05` / GitHub Activity
-
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=incodi404&show_icons=true&hide_border=true&theme=transparent&rank_icon=github](https://github-readme-stats.vercel.app/api?username=incodi404\&show_icons=true\&hide_border=true\&theme=transparent\&rank_icon=github)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=incodi404&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=incodi404\&layout=compact\&hide_border=true\&theme=transparent)" /> \</p>
-
-\<p align="center">   \<img width="90%" src="[https://github-readme-activity-graph.vercel.app/graph?username=incodi404&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=incodi404\&theme=github-compact\&hide_border=true)" /> \</p>
+\</td>
+\</tr>
+\</table>
 
 ---
 
-\<p align="center">   \<samp>BUILDING SYSTEMS. UNDERSTANDING THE DETAILS.\</samp>   \<br/>   \<sub>Open to meaningful engineering discussions and open-source collaboration.\</sub> \</p>
+## Engineering Focus
+
+| Domain              | Areas of Interest                                 |
+| :------------------ | :------------------------------------------------ |
+| Backend             | Go, Node.js, TypeScript, API architecture         |
+| Distributed Systems | Messaging, event-driven architecture, concurrency |
+| Infrastructure      | Docker, Kubernetes, Terraform, AWS                |
+| Observability       | Linux, eBPF, metrics, logging                     |
+| AI Infrastructure   | LLM agents, inference systems, orchestration      |
+
+---
+
+## Technology
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=go,ts,js,nodejs,python,docker,kubernetes,terraform,aws,linux,postgres,redis,mongodb,git&perline=7](https://skillicons.dev/icons?i=go,ts,js,nodejs,python,docker,kubernetes,terraform,aws,linux,postgres,redis,mongodb,git\&perline=7)" />
+\</p>
+
+---
+
+## GitHub Statistics
+
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=incodi404&show_icons=true&hide_border=true&theme=transparent&rank_icon=github](https://github-readme-stats.vercel.app/api?username=incodi404\&show_icons=true\&hide_border=true\&theme=transparent\&rank_icon=github)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=incodi404&layout=compact&hide_border=true&theme=transparent&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=incodi404\&layout=compact\&hide_border=true\&theme=transparent\&langs_count=8)" /> \</p>
+
+\<p align="center">   \<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=incodi404&hide_border=true&theme=transparent](https://github-readme-streak-stats.herokuapp.com/?user=incodi404\&hide_border=true\&theme=transparent)" /> \</p>
+
+\<p align="center">   \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=incodi404&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=incodi404\&theme=github-compact\&hide_border=true)" /> \</p>
+
+---
+
+\<p align="center">   \<sub>Building systems. Exploring internals. Learning through engineering.\</sub> \</p>
