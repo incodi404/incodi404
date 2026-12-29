@@ -84,13 +84,13 @@ A Go-based project exploring HTTP networking, request handling, and proxy intern
 
 ## GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=incodi404&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=incodi404&from=2024-01-01&to=2025-12-31&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=incodi404&layout=compact&hide_border=true&theme=github_dark&langs_count=8)
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=incodi404&hide_border=true&theme=github-dark)
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=incodi404&theme=github-compact&hide_border=true)
+![GitHub Contributions 2024–2025](https://github-readme-activity-graph.vercel.app/graph?username=incodi404&from=2024-01-01&to=2025-12-31&theme=github-compact&hide_border=true&area=true)
 
 ---
 
